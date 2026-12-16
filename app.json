@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "myHub",
+    "slug": "myhub-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-secure-store"]
+  }
+}
